@@ -1,0 +1,168 @@
+# divis_mod
+  ProofLib.divis_mod.dvd_mul_dvd : dvd_mul_dvd {a b c d : ℕ} (h1 : a ∣ b) (h2 : c ∣ d) : a * c ∣ b * d
+  ProofLib.divis_mod.dvd_linear_comb : dvd_linear_comb {d a b : ℤ} (ha : d ∣ a) (hb : d ∣ b) (x y : ℤ) : d ∣ a * x + b * y
+  ProofLib.divis_mod.dvd_sub_of_dvd : dvd_sub_of_dvd {d a b : ℤ} (ha : d ∣ a) (hb : d ∣ b) : d ∣ a - b
+  ProofLib.divis_mod.dvd_sub_iff_modEq : dvd_sub_iff_modEq {n a b : ℤ} : n ∣ (a - b) ↔ a ≡ b [ZMOD n]
+  ProofLib.divis_mod.coprime_mul_dvd : coprime_mul_dvd {a b n : ℕ} (hab : Nat.Coprime a b) (ha : a ∣ n) (hb : b ∣ n) : a * b ∣ n
+  ProofLib.divis_mod.modEq_add : modEq_add {n a b c d : ℤ} (h1 : a ≡ b [ZMOD n]) (h2 : c ≡ d [ZMOD n]) : a + c ≡ b + d [ZMOD n]
+  ProofLib.divis_mod.modEq_mul : modEq_mul {n a b c d : ℤ} (h1 : a ≡ b [ZMOD n]) (h2 : c ≡ d [ZMOD n]) : a * c ≡ b * d [ZMOD n]
+  ProofLib.divis_mod.modEq_pow : modEq_pow {n a b : ℤ} (k : ℕ) (h : a ≡ b [ZMOD n]) : a ^ k ≡ b ^ k [ZMOD n]
+  ProofLib.divis_mod.two_dvd_iff_mod_eq_zero : two_dvd_iff_mod_eq_zero (n : ℕ) : 2 ∣ n ↔ n % 2 = 0
+  ProofLib.divis_mod.dvd_of_mul_dvd_left : dvd_of_mul_dvd_left {a b n : ℕ} (h : a * b ∣ n) : a ∣ n
+  ProofLib.divis_mod.dvd_of_mul_dvd_right : dvd_of_mul_dvd_right {a b n : ℕ} (h : a * b ∣ n) : b ∣ n
+  ProofLib.divis_mod.pow_mod_eq : pow_mod_eq {n a : ℤ} (k : ℕ) : a ^ k ≡ (a % n) ^ k [ZMOD n]
+  ProofLib.divis_mod.emod_eq_zero_of_dvd : emod_eq_zero_of_dvd {d a : ℤ} (h : d ∣ a) : a % d = 0
+  ProofLib.divis_mod.ten_pow_modEq_one_mod_nine : ten_pow_modEq_one_mod_nine (k : ℕ) : (10 : ℤ) ^ k ≡ 1 [ZMOD 9]
+  ProofLib.divis_mod.ten_pow_modEq_one_mod_three : ten_pow_modEq_one_mod_three (k : ℕ) : (10 : ℤ) ^ k ≡ 1 [ZMOD 3]
+  ProofLib.divis_mod.modEq_cancel_right_of_coprime : modEq_cancel_right_of_coprime {n a b c : ℕ} (hc : Nat.gcd n c = 1) (h : a * c ≡ b * c [MOD n]) : a ≡ b [MOD n]
+# gcd_primes
+  ProofLib.gcd_primes.coprime_mul_dvd_of_dvd_of_dvd : coprime_mul_dvd_of_dvd_of_dvd {a b n : ℕ} (h : Nat.Coprime a b) (ha : a ∣ n) (hb : b ∣ n) : a * b ∣ n
+  ProofLib.gcd_primes.coprime_lcm_eq_mul : coprime_lcm_eq_mul {a b : ℕ} (h : Nat.Coprime a b) : Nat.lcm a b = a * b
+  ProofLib.gcd_primes.gcd_mul_lcm_eq : gcd_mul_lcm_eq (a b : ℕ) : Nat.gcd a b * Nat.lcm a b = a * b
+  ProofLib.gcd_primes.prime_dvd_mul_iff : prime_dvd_mul_iff {p a b : ℕ} (hp : p.Prime) : p ∣ a * b ↔ p ∣ a ∨ p ∣ b
+  ProofLib.gcd_primes.prime_dvd_pow : prime_dvd_pow {p a n : ℕ} (hp : p.Prime) (h : p ∣ a ^ n) : p ∣ a
+  ProofLib.gcd_primes.dvd_gcd_of_dvd : dvd_gcd_of_dvd {d a b : ℕ} (ha : d ∣ a) (hb : d ∣ b) : d ∣ Nat.gcd a b
+  ProofLib.gcd_primes.gcd_dvd_add : gcd_dvd_add (a b : ℕ) : Nat.gcd a b ∣ a + b
+  ProofLib.gcd_primes.coprime_dvd_of_dvd_mul : coprime_dvd_of_dvd_mul {a b c : ℕ} (h : Nat.Coprime a b) (hd : a ∣ b * c) : a ∣ c
+  ProofLib.gcd_primes.coprime_pow_pow : coprime_pow_pow {a b : ℕ} (h : Nat.Coprime a b) (m n : ℕ) : Nat.Coprime (a ^ m) (b ^ n)
+  ProofLib.gcd_primes.gcd_mul_left_eq : gcd_mul_left_eq (k a b : ℕ) : Nat.gcd (k * a) (k * b) = k * Nat.gcd a b
+  ProofLib.gcd_primes.exists_prime_gt : exists_prime_gt (n : ℕ) : ∃ p, n < p ∧ p.Prime
+  ProofLib.gcd_primes.coprime_dvd_mul_dvd : coprime_dvd_mul_dvd {a b n : ℕ} (h : Nat.Coprime a b) (ha : a ∣ n) (hb : b ∣ n) : a * b ∣ n
+  ProofLib.gcd_primes.prime_coprime_iff_not_dvd : prime_coprime_iff_not_dvd {p a : ℕ} (hp : p.Prime) : Nat.Coprime p a ↔ ¬ p ∣ a
+  ProofLib.gcd_primes.coprime_gcd_mul_right : coprime_gcd_mul_right {k a b : ℕ} (h : Nat.Coprime k a) : Nat.gcd k (a * b) = Nat.gcd k b
+  ProofLib.gcd_primes.dvd_sub_of_dvd_dvd : dvd_sub_of_dvd_dvd {d a b : ℕ} (ha : d ∣ a) (hb : d ∣ b) : d ∣ (a - b)
+  ProofLib.gcd_primes.le_gcd_of_dvd : le_gcd_of_dvd {d a b : ℕ} (hg : Nat.gcd a b ≠ 0) (ha : d ∣ a) (hb : d ∣ b) : d ≤ Nat.gcd a b
+# parity_int
+  ProofLib.parity_int.even_mul_succ_self : even_mul_succ_self (n : ℤ) : Even (n * (n + 1))
+  ProofLib.parity_int.nat_even_mul_succ_self : nat_even_mul_succ_self (n : ℕ) : Even (n * (n + 1))
+  ProofLib.parity_int.even_or_even_succ : even_or_even_succ (n : ℤ) : Even n ∨ Even (n + 1)
+  ProofLib.parity_int.even_iff_not_odd_int : even_iff_not_odd_int (n : ℤ) : Even n ↔ ¬ Odd n
+  ProofLib.parity_int.even_sq_iff : even_sq_iff (n : ℤ) : Even (n ^ 2) ↔ Even n
+  ProofLib.parity_int.even_sq_add_self : even_sq_add_self (n : ℤ) : Even (n ^ 2 + n)
+  ProofLib.parity_int.odd_mul_odd : odd_mul_odd (a b : ℤ) (ha : Odd a) (hb : Odd b) : Odd (a * b)
+  ProofLib.parity_int.even_add_odd_int : even_add_odd_int (a b : ℤ) (ha : Even a) (hb : Odd b) : Odd (a + b)
+  ProofLib.parity_int.two_dvd_mul_succ : two_dvd_mul_succ (n : ℤ) : (2 : ℤ) ∣ n * (n + 1)
+  ProofLib.parity_int.abs_mul_int : abs_mul_int (a b : ℤ) : |a * b| = |a| * |b|
+  ProofLib.parity_int.abs_nonneg_int : abs_nonneg_int (a : ℤ) : 0 ≤ |a|
+  ProofLib.parity_int.ediv_emod_identity : ediv_emod_identity (a b : ℤ) : b * (a / b) + a % b = a
+  ProofLib.parity_int.emod_nonneg_int : emod_nonneg_int (a b : ℤ) (hb : b ≠ 0) : 0 ≤ a % b
+  ProofLib.parity_int.odd_add_even_int : odd_add_even_int (a b : ℤ) (ha : Odd a) (hb : Even b) : Odd (a + b)
+  ProofLib.parity_int.nat_div_mul_le : nat_div_mul_le (n d : ℕ) : n / d * d ≤ n
+  ProofLib.parity_int.odd_iff_exists_int : odd_iff_exists_int (n : ℤ) : Odd n ↔ ∃ k, n = 2 * k + 1
+# inequalities
+  ProofLib.inequalities.two_mul_le_sq_add_sq : two_mul_le_sq_add_sq (a b : ℝ) : 2 * a * b ≤ a ^ 2 + b ^ 2
+  ProofLib.inequalities.mul_le_sq_avg : mul_le_sq_avg (a b : ℝ) : a * b ≤ ((a + b) / 2) ^ 2
+  ProofLib.inequalities.sqrt_mul_le_avg : sqrt_mul_le_avg {a b : ℝ} (ha : 0 ≤ a) (hb : 0 ≤ b) : Real.sqrt (a * b) ≤ (a + b) / 2
+  ProofLib.inequalities.add_inv_ge_two : add_inv_ge_two {a : ℝ} (ha : 0 < a) : 2 ≤ a + a⁻¹
+  ProofLib.inequalities.sq_add_le_two_mul_add_sq : sq_add_le_two_mul_add_sq (a b : ℝ) : (a + b) ^ 2 ≤ 2 * (a ^ 2 + b ^ 2)
+  ProofLib.inequalities.cauchy_two : cauchy_two (a b c d : ℝ) : (a * c + b * d) ^ 2 ≤ (a ^ 2 + b ^ 2) * (c ^ 2 + d ^ 2)
+  ProofLib.inequalities.abs_add_three : abs_add_three (a b c : ℝ) : |a + b + c| ≤ |a| + |b| + |c|
+  ProofLib.inequalities.abs_sub_abs_le : abs_sub_abs_le (a b : ℝ) : |(|a| - |b|)| ≤ |a - b|
+  ProofLib.inequalities.sq_diff_expand_nonneg : sq_diff_expand_nonneg (a b : ℝ) : 0 ≤ a ^ 2 - 2 * a * b + b ^ 2
+  ProofLib.inequalities.sum_sq_ge_sum_mul : sum_sq_ge_sum_mul (a b c : ℝ) : a * b + b * c + c * a ≤ a ^ 2 + b ^ 2 + c ^ 2
+  ProofLib.inequalities.three_mul_le_cube_sum : three_mul_le_cube_sum {a b c : ℝ} (ha : 0 ≤ a) (hb : 0 ≤ b) (hc : 0 ≤ c) : 3 * (a * b * c) ≤ a ^ 3 + b ^ 3 + c ^ 3
+  ProofLib.inequalities.mul_le_half_sum_sq : mul_le_half_sum_sq (a b : ℝ) : a * b ≤ (a ^ 2 + b ^ 2) / 2
+  ProofLib.inequalities.weighted_amgm_split : weighted_amgm_split {x y t : ℝ} (ht : 0 < t) : 2 * x * y ≤ t * x ^ 2 + y ^ 2 / t
+  ProofLib.inequalities.sum_sq_nonneg : sum_sq_nonneg {ι : Type*} (s : Finset ι) (f : ι → ℝ) : 0 ≤ ∑ i ∈ s, f i ^ 2
+  ProofLib.inequalities.sq_avg_le_avg_sq : sq_avg_le_avg_sq (a b : ℝ) : ((a + b) / 2) ^ 2 ≤ (a ^ 2 + b ^ 2) / 2
+  ProofLib.inequalities.abs_sum_le_sum_abs : abs_sum_le_sum_abs {ι : Type*} (s : Finset ι) (f : ι → ℝ) : |∑ i ∈ s, f i| ≤ ∑ i ∈ s, |f i|
+# induction_rec
+  ProofLib.induction_rec.sum_range_id : sum_range_id (n : ℕ) : 2 * (∑ i ∈ Finset.range (n + 1), i) = n * (n + 1)
+  ProofLib.induction_rec.sum_range_odd : sum_range_odd (n : ℕ) : (∑ i ∈ Finset.range n, (2 * i + 1)) = n ^ 2
+  ProofLib.induction_rec.sum_range_const : sum_range_const (n c : ℕ) : (∑ _i ∈ Finset.range n, c) = n * c
+  ProofLib.induction_rec.geom_telescope : geom_telescope {R : Type*} [CommRing R] (x : R) (n : ℕ) : (x - 1) * (∑ i ∈ Finset.range n, x ^ i) = x ^ n - 1
+  ProofLib.induction_rec.telescope_sum : telescope_sum {G : Type*} [AddCommGroup G] (f : ℕ → G) (n : ℕ) : (∑ i ∈ Finset.range n, (f (i + 1) - f i)) = f n - f 0
+  ProofLib.induction_rec.mono_of_step_le : mono_of_step_le {f : ℕ → ℕ} (h : ∀ n, f n ≤ f (n + 1)) : ∀ m n, m ≤ n → f m ≤ f n
+  ProofLib.induction_rec.linear_bound_of_step : linear_bound_of_step {f : ℕ → ℕ} {d : ℕ} (h : ∀ n, f (n + 1) ≤ f n + d) (n : ℕ) : f n ≤ f 0 + n * d
+  ProofLib.induction_rec.prod_range_const : prod_range_const {M : Type*} [CommMonoid M] (n : ℕ) (c : M) : (∏ _i ∈ Finset.range n, c) = c ^ n
+  ProofLib.induction_rec.strong_induction : strong_induction {P : ℕ → Prop} (H : ∀ n, (∀ m, m < n → P m) → P n) : ∀ n, P n
+  ProofLib.induction_rec.one_add_mul_le_pow_nat : one_add_mul_le_pow_nat (x : ℝ) (hx : -2 ≤ x) (n : ℕ) : 1 + n * x ≤ (1 + x) ^ n
+  ProofLib.induction_rec.sum_range_sq : sum_range_sq (n : ℕ) : 6 * (∑ i ∈ Finset.range (n + 1), i ^ 2) = n * (n + 1) * (2 * n + 1)
+  ProofLib.induction_rec.geom_bound_of_step : geom_bound_of_step {f : ℕ → ℕ} (h : ∀ n, f (n + 1) ≤ 2 * f n) (n : ℕ) : f n ≤ 2 ^ n * f 0
+  ProofLib.induction_rec.partial_sum_mono : partial_sum_mono {f : ℕ → ℝ} (hf : ∀ n, 0 ≤ f n) : Monotone (fun n => ∑ i ∈ Finset.range n, f i)
+  ProofLib.induction_rec.factorial_pos : factorial_pos (n : ℕ) : 0 < n.factorial
+  ProofLib.induction_rec.lt_two_pow_self : lt_two_pow_self (n : ℕ) : n < 2 ^ n
+# finset_sum
+  ProofLib.finset_sum.sum_range_id_mul_two : sum_range_id_mul_two (n : ℕ) : (∑ i ∈ range n, i) * 2 = n * (n - 1)
+  ProofLib.finset_sum.sum_range_succ_id_mul_two : sum_range_succ_id_mul_two (n : ℕ) : (∑ i ∈ range (n + 1), i) * 2 = n * (n + 1)
+  ProofLib.finset_sum.sum_range_succ_sq_mul_six : sum_range_succ_sq_mul_six (n : ℕ) : (∑ i ∈ range (n + 1), i ^ 2) * 6 = n * (n + 1) * (2 * n + 1)
+  ProofLib.finset_sum.sum_range_id_rat : sum_range_id_rat (n : ℕ) : (∑ i ∈ range n, (i : ℚ)) = (n : ℚ) * (n - 1) / 2
+  ProofLib.finset_sum.sum_range_cube_eq_sq_sum : sum_range_cube_eq_sq_sum (n : ℕ) : (∑ i ∈ range n, (i : ℚ) ^ 3) = (∑ i ∈ range n, (i : ℚ)) ^ 2
+  ProofLib.finset_sum.sum_range_telescope : sum_range_telescope {R : Type*} [AddCommGroup R] (f : ℕ → R) (n : ℕ) : (∑ i ∈ range n, (f (i + 1) - f i)) = f n - f 0
+  ProofLib.finset_sum.sum_range_const_eq : sum_range_const_eq {R : Type*} [AddCommMonoid R] (c : R) (n : ℕ) : (∑ _i ∈ range n, c) = n • c
+  ProofLib.finset_sum.sum_range_shift : sum_range_shift {R : Type*} [AddCommMonoid R] (f : ℕ → R) (n k : ℕ) : (∑ i ∈ range n, f (i + k)) = ∑ i ∈ Finset.Ico k (n + k), f i
+  ProofLib.finset_sum.sum_range_split_add : sum_range_split_add {R : Type*} [AddCommMonoid R] (f : ℕ → R) (m n : ℕ) : (∑ i ∈ range (m + n), f i) = (∑ i ∈ range m, f i) + ∑ i ∈ range n, f (m + i)
+  ProofLib.finset_sum.sum_range_reflect_eq : sum_range_reflect_eq {R : Type*} [AddCommMonoid R] (f : ℕ → R) (n : ℕ) : (∑ i ∈ range n, f (n - 1 - i)) = ∑ i ∈ range n, f i
+  ProofLib.finset_sum.geom_sum_mul_pred : geom_sum_mul_pred {R : Type*} [CommRing R] (x : R) (n : ℕ) : (x - 1) * (∑ i ∈ range n, x ^ i) = x ^ n - 1
+  ProofLib.finset_sum.sum_add_distrib_finset : sum_add_distrib_finset {R : Type*} [AddCommMonoid R] {ι : Type*} (s : Finset ι) (f g : ι → R) : (∑ i ∈ s, (f i + g i)) = (∑ i ∈ s, f i) + ∑ i ∈ s, g i
+  ProofLib.finset_sum.mul_sum_finset : mul_sum_finset {R : Type*} [NonUnitalNonAssocSemiring R] {ι : Type*} (s : Finset ι) (c : R) (f : ι → R) : c * (∑ i ∈ s, f i) = ∑ i ∈ s, c * f i
+  ProofLib.finset_sum.prod_range_const_eq : prod_range_const_eq {R : Type*} [CommMonoid R] (c : R) (n : ℕ) : (∏ _i ∈ range n, c) = c ^ n
+  ProofLib.finset_sum.prod_range_telescope_div : prod_range_telescope_div {K : Type*} [Field K] (f : ℕ → K) (hf : ∀ i, f i ≠ 0) (n : ℕ) : (∏ i ∈ range n, f (i + 1) / f i) = f n / f 0
+  ProofLib.finset_sum.prod_range_succ_eq_factorial : prod_range_succ_eq_factorial (n : ℕ) : (∏ i ∈ range n, (i + 1)) = Nat.factorial n
+  ProofLib.finset_sum.single_le_sum_nonneg : single_le_sum_nonneg {ι : Type*} (s : Finset ι) (f : ι → ℝ) (hf : ∀ i ∈ s, 0 ≤ f i) {j : ι} (hj : j ∈ s) : f j ≤ ∑ i ∈ s, f i
+# binom_comb
+  ProofLib.binom_comb.choose_succ_succ' : choose_succ_succ' (n k : ℕ) : (n + 1).choose (k + 1) = n.choose k + n.choose (k + 1)
+  ProofLib.binom_comb.choose_symm_eq : choose_symm_eq (n k : ℕ) (h : k ≤ n) : n.choose k = n.choose (n - k)
+  ProofLib.binom_comb.sum_row_eq_two_pow : sum_row_eq_two_pow (n : ℕ) : ∑ k ∈ Finset.range (n + 1), n.choose k = 2 ^ n
+  ProofLib.binom_comb.hockey_stick : hockey_stick (n k : ℕ) : ∑ i ∈ Finset.range (n + 1), (i + k).choose k = (n + k + 1).choose (k + 1)
+  ProofLib.binom_comb.vandermonde : vandermonde (m n k : ℕ) : (m + n).choose k = ∑ ij ∈ Finset.antidiagonal k, m.choose ij.1 * n.choose ij.2
+  ProofLib.binom_comb.choose_pos_iff : choose_pos_iff (n k : ℕ) : 0 < n.choose k ↔ k ≤ n
+  ProofLib.binom_comb.factorial_mul_factorial_dvd : factorial_mul_factorial_dvd (n k : ℕ) (h : k ≤ n) : k.factorial * (n - k).factorial ∣ n.factorial
+  ProofLib.binom_comb.choose_mul_factorial_eq : choose_mul_factorial_eq (n k : ℕ) (h : k ≤ n) : n.choose k * (k.factorial * (n - k).factorial) = n.factorial
+  ProofLib.binom_comb.choose_one : choose_one (n : ℕ) : n.choose 1 = n
+  ProofLib.binom_comb.choose_self_zero : choose_self_zero (n : ℕ) : n.choose n = 1 ∧ n.choose 0 = 1
+  ProofLib.binom_comb.choose_le_central : choose_le_central (n k : ℕ) : (2 * n).choose k ≤ (2 * n).choose n
+  ProofLib.binom_comb.central_binom_lower : central_binom_lower (n : ℕ) : 2 ^ n ≤ (2 * n).choose n
+  ProofLib.binom_comb.alternating_row_sum : alternating_row_sum (n : ℕ) (hn : n ≠ 0) : (∑ k ∈ Finset.range (n + 1), ((-1) ^ k * n.choose k : ℤ)) = 0
+  ProofLib.binom_comb.prime_dvd_choose : prime_dvd_choose {p k : ℕ} (hp : p.Prime) (hk : k ≠ 0) (hkp : k < p) : p ∣ p.choose k
+  ProofLib.binom_comb.choose_two : choose_two (n : ℕ) : n.choose 2 = n * (n - 1) / 2
+# poly_roots
+  ProofLib.poly_roots.root_iff_dvd : root_iff_dvd [CommRing R] [IsDomain R] (p : R[X]) (a : R) : p.IsRoot a ↔ (X - C a) ∣ p
+  ProofLib.poly_roots.isRoot_of_dvd : isRoot_of_dvd [CommRing R] (p : R[X]) (a : R) (h : (X - C a) ∣ p) : p.IsRoot a
+  ProofLib.poly_roots.card_roots_le_degree : card_roots_le_degree [CommRing R] [IsDomain R] (p : R[X]) : Multiset.card p.roots ≤ p.natDegree
+  ProofLib.poly_roots.eval_mul_eq : eval_mul_eq [CommSemiring R] (p q : R[X]) (x : R) : (p * q).eval x = p.eval x * q.eval x
+  ProofLib.poly_roots.isRoot_mul_iff : isRoot_mul_iff [CommRing R] [IsDomain R] (p q : R[X]) (a : R) : (p * q).IsRoot a ↔ p.IsRoot a ∨ q.IsRoot a
+  ProofLib.poly_roots.natDegree_mul_eq : natDegree_mul_eq [CommRing R] [IsDomain R] (p q : R[X]) (hp : p ≠ 0) (hq : q ≠ 0) : (p * q).natDegree = p.natDegree + q.natDegree
+  ProofLib.poly_roots.natDegree_X_sub_C_eq : natDegree_X_sub_C_eq [CommRing R] [Nontrivial R] (a : R) : (X - C a).natDegree = 1
+  ProofLib.poly_roots.eq_zero_of_natDegree_lt_card_roots : eq_zero_of_natDegree_lt_card_roots [CommRing R] [IsDomain R] (p : R[X]) (h : p.natDegree < Multiset.card p.roots) : p = 0
+  ProofLib.poly_roots.sum_roots_quadratic : sum_roots_quadratic [CommRing R] (a b : R) : ((X - C a) * (X - C b)).coeff 1 = -(a + b)
+  ProofLib.poly_roots.prod_roots_quadratic : prod_roots_quadratic [CommRing R] (a b : R) : ((X - C a) * (X - C b)).coeff 0 = a * b
+  ProofLib.poly_roots.eval_X_sub_C : eval_X_sub_C [CommRing R] (a x : R) : (X - C a).eval x = x - a
+  ProofLib.poly_roots.isRoot_of_dvd_of_isRoot : isRoot_of_dvd_of_isRoot [CommSemiring R] (p q : R[X]) (a : R) (hdvd : p ∣ q) (hroot : p.IsRoot a) : q.IsRoot a
+  ProofLib.poly_roots.roots_card_le : roots_card_le [CommRing R] [IsDomain R] (p : R[X]) (hp : p ≠ 0) : Multiset.card p.roots ≤ p.natDegree
+  ProofLib.poly_roots.card_rootSet_le_natDegree : card_rootSet_le_natDegree [CommRing R] [IsDomain R] [DecidableEq R] (p : R[X]) : p.roots.toFinset.card ≤ p.natDegree
+  ProofLib.poly_roots.X_sub_C_ne_zero : X_sub_C_ne_zero [CommRing R] [Nontrivial R] (a : R) : (X - C a) ≠ 0
+  ProofLib.poly_roots.no_roots_of_natDegree_zero : no_roots_of_natDegree_zero [CommRing R] [IsDomain R] (p : R[X]) (hp : p ≠ 0) (hdeg : p.natDegree = 0) : p.roots = 0
+  ProofLib.poly_roots.card_roots_le_natDegree' : card_roots_le_natDegree' [CommRing R] [IsDomain R] (p : R[X]) : Multiset.card p.roots ≤ p.natDegree
+# seq_series
+  ProofLib.seq_series.sum_range_id_closed : sum_range_id_closed (n : ℕ) : 2 * (∑ i ∈ Finset.range n, i) = n * (n - 1)
+  ProofLib.seq_series.sum_range_id_real : sum_range_id_real (n : ℕ) : (∑ i ∈ Finset.range n, (i : ℝ)) = n * (n - 1) / 2
+  ProofLib.seq_series.geom_sum_mul_closed : geom_sum_mul_closed {α : Type*} [CommRing α] (x : α) (n : ℕ) : (x - 1) * (∑ i ∈ Finset.range n, x ^ i) = x ^ n - 1
+  ProofLib.seq_series.geom_sum_eq_div : geom_sum_eq_div {α : Type*} [Field α] {x : α} (hx : x ≠ 1) (n : ℕ) : (∑ i ∈ Finset.range n, x ^ i) = (x ^ n - 1) / (x - 1)
+  ProofLib.seq_series.sum_range_telescope : sum_range_telescope {α : Type*} [AddCommGroup α] (f : ℕ → α) (n : ℕ) : (∑ i ∈ Finset.range n, (f (i + 1) - f i)) = f n - f 0
+  ProofLib.seq_series.prod_range_telescope : prod_range_telescope {α : Type*} [Field α] (f : ℕ → α) (hf : ∀ i, f i ≠ 0) (n : ℕ) : (∏ i ∈ Finset.range n, f (i + 1) / f i) = f n / f 0
+  ProofLib.seq_series.monotone_bdd_above_tendsto : monotone_bdd_above_tendsto {f : ℕ → ℝ} (hmono : Monotone f) (hbdd : BddAbove (Set.range f)) : ∃ L, Filter.Tendsto f Filter.atTop (nhds L)
+  ProofLib.seq_series.antitone_bdd_below_tendsto : antitone_bdd_below_tendsto {f : ℕ → ℝ} (hanti : Antitone f) (hbdd : BddBelow (Set.range f)) : ∃ L, Filter.Tendsto f Filter.atTop (nhds L)
+  ProofLib.seq_series.sum_range_sq_real : sum_range_sq_real (n : ℕ) : (∑ i ∈ Finset.range n, (i : ℝ) ^ 2) = (n - 1) * n * (2 * n - 1) / 6
+  ProofLib.seq_series.tendsto_of_squeeze : tendsto_of_squeeze {f g h : ℕ → ℝ} {L : ℝ} (hg : Filter.Tendsto g Filter.atTop (nhds L)) (hh : Filter.Tendsto h Filter.atTop (nhds L)) (hgf : ∀ n, g n ≤ f n) (hfh : ∀ n, f n ≤ h n) : Filter.Tendsto f Filter.atTop (nhds L)
+  ProofLib.seq_series.geom_tendsto_zero : geom_tendsto_zero {r : ℝ} (hr : |r| < 1) : Filter.Tendsto (fun n => r ^ n) Filter.atTop (nhds 0)
+  ProofLib.seq_series.one_div_succ_tendsto_zero : one_div_succ_tendsto_zero : Filter.Tendsto (fun n : ℕ => 1 / (n + 1 : ℝ)) Filter.atTop (nhds 0)
+  ProofLib.seq_series.tendsto_bddAbove : tendsto_bddAbove {f : ℕ → ℝ} {L : ℝ} (h : Filter.Tendsto f Filter.atTop (nhds L)) : BddAbove (Set.range f)
+  ProofLib.seq_series.sum_range_const : sum_range_const {α : Type*} [AddCommMonoid α] (c : α) (n : ℕ) : (∑ _i ∈ Finset.range n, c) = n • c
+  ProofLib.seq_series.arith_series_closed : arith_series_closed (a d : ℝ) (n : ℕ) : (∑ i ∈ Finset.range n, (a + i * d)) = n * a + d * (n * (n - 1) / 2)
+# nt_advanced
+  ProofLib.nt_advanced.flt_zmod_pow_p : flt_zmod_pow_p (p : ℕ) [Fact (Nat.Prime p)] (a : ZMod p) : a ^ p = a
+  ProofLib.nt_advanced.flt_zmod_pow_card_sub_one : flt_zmod_pow_card_sub_one (p : ℕ) [Fact (Nat.Prime p)] {a : ZMod p} (ha : a ≠ 0) : a ^ (p - 1) = 1
+  ProofLib.nt_advanced.prime_dvd_pow_sub_self : prime_dvd_pow_sub_self (p : ℕ) [hp : Fact (Nat.Prime p)] (n : ℤ) : (p : ℤ) ∣ n ^ p - n
+  ProofLib.nt_advanced.euler_zmod_pow_totient : euler_zmod_pow_totient (n : ℕ) [NeZero n] (a : (ZMod n)ˣ) : a ^ Nat.totient n = 1
+  ProofLib.nt_advanced.euler_modeq_pow_totient : euler_modeq_pow_totient {a n : ℕ} (h : Nat.Coprime a n) : a ^ Nat.totient n ≡ 1 [MOD n]
+  ProofLib.nt_advanced.six_dvd_pow_three_sub_self : six_dvd_pow_three_sub_self (n : ℤ) : (6 : ℤ) ∣ n ^ 3 - n
+  ProofLib.nt_advanced.thirty_dvd_pow_five_sub_self : thirty_dvd_pow_five_sub_self (n : ℤ) : (30 : ℤ) ∣ n ^ 5 - n
+  ProofLib.nt_advanced.two_dvd_pow_two_sub_self : two_dvd_pow_two_sub_self (n : ℤ) : (2 : ℤ) ∣ n ^ 2 - n
+  ProofLib.nt_advanced.orderOf_dvd_of_pow_eq_one_general : orderOf_dvd_of_pow_eq_one_general {G : Type*} [Monoid G] {a : G} {k : ℕ} (h : a ^ k = 1) : orderOf a ∣ k
+  ProofLib.nt_advanced.pow_eq_one_iff_orderOf_dvd : pow_eq_one_iff_orderOf_dvd {G : Type*} [Monoid G] {a : G} {k : ℕ} : a ^ k = 1 ↔ orderOf a ∣ k
+  ProofLib.nt_advanced.orderOf_dvd_card_sub_one : orderOf_dvd_card_sub_one (p : ℕ) [Fact (Nat.Prime p)] {a : ZMod p} (ha : a ≠ 0) : orderOf a ∣ (p - 1)
+  ProofLib.nt_advanced.coprime_mul_dvd : coprime_mul_dvd {m n a : ℕ} (h : Nat.Coprime m n) (hm : m ∣ a) (hn : n ∣ a) : m * n ∣ a
+  ProofLib.nt_advanced.euler_criterion_pow_eq_one_or : euler_criterion_pow_eq_one_or {p : ℕ} [Fact (Nat.Prime p)] {a : ZMod p} (ha : a ≠ 0) : (a ^ (p / 2)) ^ 2 = 1 ∨ p = 2
+  ProofLib.nt_advanced.isSquare_sq : isSquare_sq {α : Type*} [Monoid α] (b : α) : IsSquare (b ^ 2)
+  ProofLib.nt_advanced.nat_pow_card_modEq : nat_pow_card_modEq (p : ℕ) [Fact (Nat.Prime p)] (n : ℕ) : n ^ p ≡ n [MOD p]

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+.api_spend.json
+.lake/
+env/lean-v4.27/ProofLib.lean
+pe_*.lean
+outputs/
+traces*/
+*_results.json
+proofevolve_results.json
+proofevolve_evolve.json
+.DS_Store
