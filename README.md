@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://arxiv.org/abs/2608.26334"><img src="https://img.shields.io/badge/arXiv-2608.26334-b31b1b.svg" alt="arXiv"></a>
-  <a href="https://wenqian-ye.github.io/proofevolve/"><img src="https://img.shields.io/badge/Project-Page-1f6feb.svg" alt="Project Page"></a>
+  <a href="https://facebookresearch.github.io/proofevolve/"><img src="https://img.shields.io/badge/Project-Page-1f6feb.svg" alt="Project Page"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg" alt="License: CC BY-NC 4.0"></a>
   <a href="requirements.txt"><img src="https://img.shields.io/badge/Python-3.10%2B-3776ab.svg" alt="Python 3.10+"></a>
   <a href="env"><img src="https://img.shields.io/badge/Lean-4-5c2d91.svg" alt="Lean 4"></a>
